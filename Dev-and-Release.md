@@ -1,17 +1,15 @@
-# Dev and Release
-
-## Dev Env
+# Dev Env
 
 1. Download Node v20 or higher 
 1. Use the NPM version in the referenced in repo (currenly 9.9.0) `npm install -g npm@9.9.0`
 1. Run `npm i` if not run in the past
 
-## Publish
+# Publish
 
-### First Time
+## First Time
 1. `npm install -g lerna`
 
-### Each Time 
+## Each Time 
 
 1. Create a branch for version bump `user/you/vX.Y.Z`.
 1. Update CHANGELOG.md
